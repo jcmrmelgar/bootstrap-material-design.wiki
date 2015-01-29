@@ -1,10 +1,10 @@
 # Development
 
-Material Design for Bootstrap ("MDB") is developed with mainly two languages: LESS and JavaScript.
+Material Design for Bootstrap ("MD4B") is developed with mainly two languages: LESS and JavaScript.
 
 Source files are in the `less/` and `scripts/` directories, the first contains the source of the LESS files and the second one contains the JavaScript source files.
 
-MDB uses `material.css` as stylesheet, `material-wfont.css` is the same file, but with the Google Web fonts included for Roboto.  
+MD4B uses `material.css` as stylesheet, `material-wfont.css` is the same file, but with the Google Web fonts included for Roboto.
 `material.js`, instead, is used to add some extra markup and some jQuery events used to add animations to the elements.
 
 ## LESS
