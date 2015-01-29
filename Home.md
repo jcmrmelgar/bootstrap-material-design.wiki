@@ -1,1 +1,1 @@
-Welcome to the bootstrap-material-design wiki!
+Welcome to the Material Design for Bootstrap ("MD4B") wiki!
